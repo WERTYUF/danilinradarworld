@@ -100,7 +100,7 @@ const tg = window.Telegram && window.Telegram.WebApp;
 if (tg) { tg.ready(); tg.expand(); }
 // Если страница лежит НЕ на сервере radar.py, впиши сюда адрес сервера без слэша в конце,
 // например "https://abc123.serveousercontent.com". Если страницу отдаёт radar.py, оставь пусто.
-const API_BASE = "";
+const API_BASE = "https://4e57e57a43f67d6d-5-175-178-47.serveousercontent.com";
 const INIT = tg ? tg.initData : "";
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
